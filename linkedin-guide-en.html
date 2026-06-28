@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinkedIn Optimization Guide — Build a Profile That Gets You Hired</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-deep:#060C1A;--bg-card:#0D1526;--bg-elevated:#12203A;--border:#1E3459;
+    --blue-core:#0A66C2;--blue-bright:#1D8CE0;--cyan:#38BDF8;--cyan-dim:#0EA5E9;
+    --text-primary:#F0F6FF;--text-secondary:#8BA3C7;--text-muted:#4A6785;
+    --accent-glow:rgba(56,189,248,0.12);--green:#34D399;--red:#F87171;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.7;min-height:100vh;}
+  .hero{position:relative;overflow:hidden;padding:100px 24px 80px;text-align:center;background:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(10,102,194,0.25) 0%,transparent 70%);}
+  .hero::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(30,52,89,0.3) 40px),repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(30,52,89,0.3) 40px);mask:radial-gradient(ellipse 80% 80% at 50% 0%,black 30%,transparent 75%);}
+  .hero-tag{display:inline-block;background:rgba(10,102,194,0.15);border:1px solid rgba(10,102,194,0.4);color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;padding:6px 16px;border-radius:100px;margin-bottom:28px;}
+  .hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,6vw,3.8rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;margin-bottom:20px;}
+  .hero h1 span{background:linear-gradient(135deg,var(--blue-bright),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+  .hero p{max-width:540px;margin:0 auto 40px;color:var(--text-secondary);font-size:1.05rem;font-weight:300;}
+  .hero-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;position:relative;z-index:1;}
+  .stat-pill{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:12px 22px;font-family:'Space Grotesk',sans-serif;}
+  .stat-pill strong{display:block;font-size:1.5rem;font-weight:700;color:var(--cyan);line-height:1;}
+  .stat-pill span{font-size:0.75rem;color:var(--text-secondary);font-weight:400;}
+  .container{max-width:860px;margin:0 auto;padding:0 24px 80px;}
+  .section{margin-top:64px;position:relative;}
+  .section-header{display:flex;align-items:flex-start;gap:20px;margin-bottom:28px;}
+  .section-num{font-family:'Space Grotesk',sans-serif;font-size:3.5rem;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--border);flex-shrink:0;user-select:none;margin-top:4px;transition:-webkit-text-stroke 0.3s;}
+  .section:hover .section-num{-webkit-text-stroke-color:var(--blue-bright);}
+  .section-title{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;font-weight:700;letter-spacing:-0.02em;line-height:1.25;}
+  .section-subtitle{color:var(--cyan);font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px;}
+  .card{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:24px 28px;margin-bottom:16px;}
+  .card-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;letter-spacing:0.04em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+  .card-title .dot{width:6px;height:6px;border-radius:50%;background:var(--cyan);display:inline-block;}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:600px){.two-col{grid-template-columns:1fr;}}
+  .do-card{background:rgba(52,211,153,0.06);border:1px solid rgba(52,211,153,0.2);border-radius:14px;padding:20px 22px;}
+  .dont-card{background:rgba(248,113,113,0.06);border:1px solid rgba(248,113,113,0.2);border-radius:14px;padding:20px 22px;}
+  .do-card h4{color:var(--green);font-family:'Space Grotesk',sans-serif;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:12px;}
+  .dont-card h4{color:var(--red);font-family:'Space Grotesk',sans-serif;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:12px;}
+  .check-list{list-style:none;}
+  .check-list li{padding:5px 0;padding-left:22px;position:relative;color:var(--text-secondary);font-size:0.9rem;}
+  .check-list.green li::before{content:'✓';color:var(--green);position:absolute;left:0;font-weight:700;}
+  .check-list.red li::before{content:'✗';color:var(--red);position:absolute;left:0;font-weight:700;}
+  .headline-table{width:100%;border-collapse:collapse;}
+  .headline-table th{text-align:left;padding:10px 14px;font-family:'Space Grotesk',sans-serif;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);border-bottom:1px solid var(--border);}
+  .headline-table td{padding:12px 14px;font-size:0.88rem;border-bottom:1px solid rgba(30,52,89,0.5);color:var(--text-secondary);vertical-align:middle;}
+  .headline-table td:first-child{color:var(--red);}
+  .headline-table td:last-child{color:var(--green);}
+  .headline-table tr:last-child td{border-bottom:none;}
+  .formula-box{background:var(--accent-glow);border:1px solid rgba(56,189,248,0.25);border-left:3px solid var(--cyan);border-radius:12px;padding:18px 22px;font-family:'Space Grotesk',sans-serif;font-size:0.92rem;color:var(--cyan);margin:16px 0;}
+  .formula-box span{color:var(--text-secondary);}
+  .compare-block{background:var(--bg-elevated);border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-bottom:14px;font-size:0.88rem;color:var(--text-secondary);line-height:1.65;}
+  .compare-block .label{font-family:'Space Grotesk',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+  .compare-block .label.bad{color:var(--red);}
+  .compare-block .label.good{color:var(--green);}
+  .compare-block .why{margin-top:10px;font-size:0.8rem;color:var(--text-muted);font-style:italic;}
+  .compare-block ul{padding-left:18px;margin:8px 0;}
+  .compare-block ul li{margin:4px 0;}
+  .metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px;}
+  .metric-card{background:var(--bg-elevated);border:1px solid var(--border);border-radius:12px;padding:14px 16px;font-size:0.85rem;}
+  .metric-card .metric-label{color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;}
+  .metric-card p{color:var(--text-secondary);font-size:0.82rem;}
+  .skill-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;}
+  .skill-col{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;}
+  .skill-col h4{font-family:'Space Grotesk',sans-serif;font-size:0.78rem;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border);}
+  .skill-tag{display:inline-block;background:rgba(10,102,194,0.12);border:1px solid rgba(10,102,194,0.25);color:var(--text-secondary);font-size:0.78rem;padding:3px 10px;border-radius:6px;margin:3px 2px;}
+  .checklist-section{margin-bottom:32px;}
+  .checklist-section h3{font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+  .checklist-section h3::after{content:'';flex:1;height:1px;background:var(--border);}
+  .check-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid rgba(30,52,89,0.4);cursor:pointer;transition:opacity 0.2s;}
+  .check-item:last-child{border-bottom:none;}
+  .check-item:hover .checkbox{border-color:var(--cyan);}
+  .checkbox{width:18px;height:18px;border:1.5px solid var(--border);border-radius:5px;flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;transition:all 0.2s;background:transparent;}
+  .check-item.checked .checkbox{background:var(--blue-core);border-color:var(--blue-core);}
+  .check-item.checked .checkbox::after{content:'✓';color:white;font-size:11px;font-weight:700;}
+  .check-item.checked .check-text{color:var(--text-muted);text-decoration:line-through;}
+  .check-text{font-size:0.88rem;color:var(--text-secondary);line-height:1.5;}
+  .progress-wrap{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;padding:22px 26px;margin-bottom:32px;position:sticky;top:16px;z-index:10;backdrop-filter:blur(12px);}
+  .progress-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+  .progress-label{font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:600;color:var(--text-secondary);}
+  .progress-count{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--cyan);}
+  .progress-track{height:6px;background:var(--bg-elevated);border-radius:100px;overflow:hidden;}
+  .progress-fill{height:100%;background:linear-gradient(90deg,var(--blue-core),var(--cyan));border-radius:100px;transition:width 0.4s cubic-bezier(.4,0,.2,1);width:0%;}
+  .pro-tip{background:rgba(10,102,194,0.08);border:1px solid rgba(10,102,194,0.2);border-left:3px solid var(--blue-bright);border-radius:10px;padding:14px 18px;margin-top:14px;font-size:0.85rem;color:var(--text-secondary);}
+  .pro-tip strong{color:var(--blue-bright);font-family:'Space Grotesk',sans-serif;}
+  .final-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px;}
+  .final-card{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:20px 22px;}
+  .final-card .icon{font-size:1.4rem;margin-bottom:10px;}
+  .final-card h4{font-family:'Space Grotesk',sans-serif;font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-bottom:6px;}
+  .final-card p{font-size:0.82rem;color:var(--text-secondary);}
+  footer{text-align:center;padding:40px 24px 60px;color:var(--text-muted);font-size:0.8rem;border-top:1px solid var(--border);}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:56px 0 0;}
+  .nav{position:sticky;top:0;z-index:100;background:rgba(6,12,26,0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;gap:8px;overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none;}
+  .nav::-webkit-scrollbar{display:none;}
+  .nav-logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:0.9rem;color:var(--text-primary);white-space:nowrap;margin-right:8px;display:flex;align-items:center;gap:7px;}
+  .nav-logo .in-icon{width:22px;height:22px;background:var(--blue-core);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:800;color:white;flex-shrink:0;}
+  .nav-sep{width:1px;height:18px;background:var(--border);flex-shrink:0;}
+  .nav a{color:var(--text-secondary);text-decoration:none;font-size:0.8rem;white-space:nowrap;padding:4px 10px;border-radius:7px;transition:all 0.2s;font-weight:500;}
+  .nav a:hover{color:var(--text-primary);background:var(--bg-elevated);}
+  .xyz-table{width:100%;border-collapse:collapse;margin-top:14px;}
+  .xyz-table thead tr{background:var(--bg-elevated);}
+  .xyz-table th{padding:10px 14px;font-family:'Space Grotesk',sans-serif;font-size:0.76rem;letter-spacing:0.07em;text-transform:uppercase;color:var(--cyan);text-align:left;border-bottom:1px solid var(--border);}
+  .xyz-table td{padding:10px 14px;font-size:0.83rem;color:var(--text-secondary);border-bottom:1px solid rgba(30,52,89,0.4);vertical-align:top;}
+  .xyz-table tr:last-child td{border-bottom:none;}
+  .xyz-table td:first-child{color:var(--text-secondary);font-weight:500;}
+  .xyz-table td.bad{color:var(--red);}
+  .xyz-table td.good{color:var(--green);}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo"><div class="in-icon">in</div>LinkedIn Guide</div>
+  <div class="nav-sep"></div>
+  <a href="#photo">Photo</a>
+  <a href="#headline">Headline</a>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#engagement">Engagement</a>
+  <a href="#checklist">Checklist</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-tag">Complete Guide · Students &amp; First-Time Job Seekers</div>
+  <h1>Build a Profile That<br><span>Gets You Hired</span></h1>
+  <p>Recruiters scan your LinkedIn profile in 6–7 seconds. This guide shows you how to optimize every section so your profile stands out — without the fluff.</p>
+  <div class="hero-stats">
+    <div class="stat-pill"><strong>21×</strong><span>more views with a pro photo</span></div>
+    <div class="stat-pill"><strong>36%</strong><span>more views with a strong headline</span></div>
+    <div class="stat-pill"><strong>40×</strong><span>more opportunities (complete profile)</span></div>
+    <div class="stat-pill"><strong>7s</strong><span>recruiter decision window</span></div>
+  </div>
+</section>
+
+<div class="container">
+
+  <div class="divider"></div>
+  <section class="section" id="photo">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <div>
+        <div class="section-subtitle">First impression</div>
+        <h2 class="section-title">Your Professional Photo</h2>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="do-card">
+        <h4>✓ Do This</h4>
+        <ul class="check-list green">
+          <li>Clear headshot (face fills 60% of frame)</li>
+          <li>Good lighting (natural or soft studio)</li>
+          <li>Plain or slightly blurred background</li>
+          <li>Professional dress for your industry</li>
+          <li>Genuine smile, looking at camera</li>
+          <li>Recent photo (within 1–2 years)</li>
+        </ul>
+      </div>
+      <div class="dont-card">
+        <h4>✗ Avoid This</h4>
+        <ul class="check-list red">
+          <li>Sunglasses, hats, or filters</li>
+          <li>Group photos or cropped images</li>
+          <li>Casual selfies (beach, party, car)</li>
+          <li>Very old photos</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pro-tip"><strong>Pro Tip ·</strong> A professional headshot gets 7× more clicks than a profile with no photo at all.</div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="headline">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <div>
+        <div class="section-subtitle">120 characters to make an impression</div>
+        <h2 class="section-title">Crafting a Powerful Headline</h2>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Examples — Weak vs Strong</div>
+      <table class="headline-table">
+        <thead><tr><th>❌ Weak</th><th>✅ Strong</th></tr></thead>
+        <tbody>
+          <tr><td>Student at University XYZ</td><td>Computer Science Student | Seeking Internship | Python, Web Dev</td></tr>
+          <tr><td>Recently Graduated</td><td>Recent Grad | QA Automation Engineer | Selenium, Python</td></tr>
+          <tr><td>Looking for a job</td><td>Junior Cybersecurity Analyst | Threat Detection | SIEM | Open to Opportunities</td></tr>
+          <tr><td>Test Engineer</td><td>QA Automation Engineer | Test Design &amp; Execution | Robot Framework</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="formula-box">
+      <strong>[Current Role / Target Role]</strong> <span>|</span> <strong>[Key Skill #1]</strong> <span>|</span> <strong>[Key Skill #2]</strong> <span>|</span> <strong>[Call to Action]</strong>
+    </div>
+    <div class="pro-tip"><strong>Pro Tips ·</strong> Use pipes (|) to separate ideas — easier to scan. Include 2–3 keywords recruiters search for. End with a CTA: "Open to opportunities", "DM me", "Let's connect".</div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="about">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <div>
+        <div class="section-subtitle">Your story</div>
+        <h2 class="section-title">Writing an About Section That Sells</h2>
+      </div>
+    </div>
+    <div class="compare-block">
+      <div class="label bad">❌ Weak — Generic</div>
+      "I am passionate about technology and cybersecurity. I am currently pursuing a Master's degree and am open to new opportunities. I like to learn and collaborate."
+      <div class="why">Too vague, no specifics, doesn't show what you actually do.</div>
+    </div>
+    <div class="compare-block">
+      <div class="label good">✅ Strong — Specific</div>
+      "Cybersecurity analyst with hands-on experience in threat detection, incident response, and security auditing. Passionate about protecting organizations from evolving threats.<br><br>
+      <strong style="color:var(--text-primary)">What I do:</strong>
+      <ul>
+        <li>SIEM &amp; log analysis (Splunk, ELK)</li>
+        <li>Vulnerability assessment &amp; remediation</li>
+        <li>Incident response &amp; threat hunting</li>
+        <li>Security compliance &amp; risk management</li>
+      </ul><br>
+      Currently seeking a junior SOC analyst or cybersecurity engineer role at innovative startups or MSPs. Open to hybrid and remote opportunities.<br><br>
+      Let's connect if you're hiring or building something interesting! 📧"
+      <div class="why">Specific skills, clear on what you do, shows what you're looking for.</div>
+    </div>
+    <div class="card" style="margin-top:16px;">
+      <div class="card-title"><span class="dot"></span>About Section Formula — 4 Steps</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:8px;">
+        <div style="background:var(--bg-elevated);border-radius:10px;padding:14px 16px;">
+          <div style="color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">01 · Hook</div>
+          <p style="font-size:0.82rem;color:var(--text-secondary);">One sentence on your focus</p>
+        </div>
+        <div style="background:var(--bg-elevated);border-radius:10px;padding:14px 16px;">
+          <div style="color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">02 · Skills</div>
+          <p style="font-size:0.82rem;color:var(--text-secondary);">3–4 bullet points of core skills</p>
+        </div>
+        <div style="background:var(--bg-elevated);border-radius:10px;padding:14px 16px;">
+          <div style="color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">03 · Target</div>
+          <p style="font-size:0.82rem;color:var(--text-secondary);">Role, company size, location</p>
+        </div>
+        <div style="background:var(--bg-elevated);border-radius:10px;padding:14px 16px;">
+          <div style="color:var(--cyan);font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">04 · CTA</div>
+          <p style="font-size:0.82rem;color:var(--text-secondary);">"Let's connect", "DM me", email</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="experience">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <div>
+        <div class="section-subtitle">Impact, not tasks</div>
+        <h2 class="section-title">Experience Bullets That Impress</h2>
+      </div>
+    </div>
+    <div class="compare-block">
+      <div class="label bad">❌ Weak — Task-focused</div>
+      "Responsible for testing the mobile app and reporting bugs"
+    </div>
+    <div class="compare-block">
+      <div class="label good">✅ Strong — Impact-focused</div>
+      "Automated regression testing for mobile app, reducing manual testing time by <strong style="color:var(--green)">40%</strong> and improving release cycle from 2 weeks to <strong style="color:var(--green)">5 days</strong>"
+    </div>
+    <div class="formula-box" style="margin-top:16px;">
+      <strong>XYZ Formula ·</strong> <span>Action (verb + task)</span> → <strong>Metric (number, %)</strong> → <span>Result (business impact)</span>
+    </div>
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Examples by Role</div>
+      <table class="xyz-table">
+        <thead><tr><th>Role</th><th class="bad">❌ Weak</th><th class="good">✅ Strong</th></tr></thead>
+        <tbody>
+          <tr><td>QA/Test</td><td class="bad">Performed manual testing</td><td class="good">Designed test cases for 3 features; caught 15+ critical bugs pre-production</td></tr>
+          <tr><td>Cybersec/SOC</td><td class="bad">Monitored security alerts</td><td class="good">Analyzed 500+ alerts/day; reduced analyst workload by 2 hours/day</td></tr>
+          <tr><td>Network</td><td class="bad">Set up network equipment</td><td class="good">Deployed LAN for 50-person office; achieved 99.8% uptime in first 3 months</td></tr>
+          <tr><td>Developer</td><td class="bad">Built features in Python</td><td class="good">Developed 4 Python scripts to automate data processing; saved team 10h/week</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric-card"><div class="metric-label">⏱ Time</div><p>"saved X hours", "reduced cycle from X to Y"</p></div>
+      <div class="metric-card"><div class="metric-label">✅ Quality</div><p>"increased accuracy to X%", "reduced bugs by X%"</p></div>
+      <div class="metric-card"><div class="metric-label">📊 Scale</div><p>"managed X systems", "supported X clients"</p></div>
+      <div class="metric-card"><div class="metric-label">⚡ Speed</div><p>"improved performance by X%", "faster by X days"</p></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="skills">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <div>
+        <div class="section-subtitle">Keywords for recruiters</div>
+        <h2 class="section-title">Skills &amp; Endorsements Strategy</h2>
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:20px;">
+      <div class="card-title"><span class="dot"></span>4-Step Strategy</div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px;">
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <div style="width:26px;height:26px;border-radius:50%;background:rgba(56,189,248,0.15);border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;color:var(--cyan);flex-shrink:0;">1</div>
+          <p style="font-size:0.87rem;color:var(--text-secondary);padding-top:3px;">Look at 5–10 job postings for your target role. What skills appear most often?</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <div style="width:26px;height:26px;border-radius:50%;background:rgba(56,189,248,0.15);border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;color:var(--cyan);flex-shrink:0;">2</div>
+          <p style="font-size:0.87rem;color:var(--text-secondary);padding-top:3px;">Add technical skills first — tools, languages, frameworks.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <div style="width:26px;height:26px;border-radius:50%;background:rgba(56,189,248,0.15);border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;color:var(--cyan);flex-shrink:0;">3</div>
+          <p style="font-size:0.87rem;color:var(--text-secondary);padding-top:3px;">Add soft skills second — pick your strongest 3–4 only.</p>
+        </div>
+        <div style="display:flex;gap:14px;align-items:flex-start;">
+          <div style="width:26px;height:26px;border-radius:50%;background:rgba(56,189,248,0.15);border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-size:0.72rem;font-weight:700;color:var(--cyan);flex-shrink:0;">4</div>
+          <p style="font-size:0.87rem;color:var(--text-secondary);padding-top:3px;">Pin your top 3 skills — these should be your strongest and most job-relevant.</p>
+        </div>
+      </div>
+    </div>
+    <div class="skill-cols">
+      <div class="skill-col">
+        <h4>Cybersecurity</h4>
+        <span class="skill-tag">SIEM (Splunk, ELK)</span><span class="skill-tag">Threat Detection</span><span class="skill-tag">Incident Response</span><span class="skill-tag">Malware Analysis</span><span class="skill-tag">Linux/Windows Admin</span><span class="skill-tag">Risk Assessment</span><span class="skill-tag">Python/Bash</span>
+      </div>
+      <div class="skill-col">
+        <h4>QA Automation</h4>
+        <span class="skill-tag">Test Automation</span><span class="skill-tag">Selenium</span><span class="skill-tag">Robot Framework</span><span class="skill-tag">Python</span><span class="skill-tag">API Testing</span><span class="skill-tag">JIRA</span><span class="skill-tag">Manual Testing</span>
+      </div>
+      <div class="skill-col">
+        <h4>Network/Telecom</h4>
+        <span class="skill-tag">Network Administration</span><span class="skill-tag">LAN/WLAN</span><span class="skill-tag">5G/4G Technologies</span><span class="skill-tag">Cisco/Juniper</span><span class="skill-tag">Firewalls/VPNs</span><span class="skill-tag">Network Security</span>
+      </div>
+    </div>
+    <div class="pro-tip"><strong>About Endorsements ·</strong> Endorsements are social proof — more = more credible. You can swap endorsements with peers. Focus on quality over quantity. Hide skills that don't match your target role.</div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="engagement">
+    <div class="section-header">
+      <div class="section-num">06</div>
+      <div>
+        <div class="section-subtitle">Visibility &amp; network</div>
+        <h2 class="section-title">Content &amp; Engagement Strategy</h2>
+      </div>
+    </div>
+    <div class="two-col" style="margin-bottom:16px;">
+      <div class="do-card">
+        <h4>✓ Best Practices</h4>
+        <ul class="check-list green">
+          <li>Like &amp; comment 2–3× per week</li>
+          <li>Share industry news 1× per week</li>
+          <li>Post your own content 1× per month</li>
+          <li>Congratulate your network on new roles</li>
+        </ul>
+      </div>
+      <div class="dont-card">
+        <h4>✗ What NOT to Post</h4>
+        <ul class="check-list red">
+          <li>Complaints about work or colleagues</li>
+          <li>Controversial political/religious content</li>
+          <li>Spam or "get rich quick" schemes</li>
+          <li>Overly personal content / rants</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Post Ideas for Students &amp; Juniors</div>
+      <ul class="check-list green" style="margin-top:6px;">
+        <li>Lessons you learned from a project or course</li>
+        <li>A tool or technology you just mastered</li>
+        <li>An interesting article from your field + your thoughts</li>
+        <li>A question you're curious about in your industry</li>
+        <li>Congratulations to connections on new roles</li>
+      </ul>
+    </div>
+    <div class="pro-tip"><strong>Pro Tip ·</strong> You don't need to post constantly. 1–2 thoughtful posts per month beats 10 random ones. Quality always wins over quantity.</div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section" id="checklist">
+    <div class="section-header">
+      <div class="section-num">07</div>
+      <div>
+        <div class="section-subtitle">Your profile audit</div>
+        <h2 class="section-title">LinkedIn Optimization Checklist</h2>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-header">
+        <span class="progress-label">Profile completion</span>
+        <span class="progress-count" id="progressCount">0 / 22</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>Profile Photo</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Professional headshot with clear face</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Good lighting, neutral background</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Recent photo (within 1–2 years)</div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>Headline (120 characters)</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Includes target job title or current role</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Mentions 2–3 key skills</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Has a call to action ("Open to opportunities"…)</div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>About Section</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Opens with a clear hook (who you are)</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Lists 3–4 core skills / areas of focus</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Specifies what job / opportunities you're seeking</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Includes location or work preferences</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Has a call to action (email, DM, etc.)</div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>Experience Section</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">All internships / jobs listed with dates</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Each role has 3–5 bullet points</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Bullets start with an action verb (Designed, Built, Analyzed…)</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Bullets include metrics / results (numbers, percentages, time)</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Relevant tools and technologies mentioned</div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>Skills Section</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">15–25 skills added (technical + soft skills)</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Top 3 skills are pinned (your strongest)</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">Skills match the job postings you're targeting</div></div>
+    </div>
+
+    <div class="checklist-section">
+      <h3>Activity &amp; Engagement</h3>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">"Open to work" status enabled</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">5+ likes / comments this month</div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="checkbox"></div><div class="check-text">You follow industry leaders in your field</div></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+  <section class="section">
+    <div class="section-header">
+      <div class="section-num">🚀</div>
+      <div>
+        <div class="section-subtitle">Wrapping up</div>
+        <h2 class="section-title">Final Tips</h2>
+      </div>
+    </div>
+    <div class="final-grid">
+      <div class="final-card"><div class="icon">🎯</div><h4>Authenticity wins</h4><p>Recruiters can spot generic copy. Write like a human, not a résumé template.</p></div>
+      <div class="final-card"><div class="icon">🔄</div><h4>Keep it updated</h4><p>Review your profile every 3 months. Add new projects, skills, and experiences.</p></div>
+      <div class="final-card"><div class="icon">👤</div><h4>Make it about the reader</h4><p>Use language that speaks to what companies are looking for, not just what you want.</p></div>
+      <div class="final-card"><div class="icon">✉️</div><h4>Personalize your outreach</h4><p>When you message a recruiter, mention why you're specifically interested in THEM.</p></div>
+      <div class="final-card"><div class="icon">⚡</div><h4>Don't overthink it</h4><p>Your profile doesn't need to be perfect. Start with the basics and improve over time.</p></div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div style="font-family:'Space Grotesk',sans-serif;font-size:1rem;font-weight:600;color:var(--text-secondary);margin-bottom:8px;">LinkedIn Optimization Guide</div>
+  <p>Your profile is a living document — update it as you grow. Good luck! 🚀</p>
+</footer>
+
+<script>
+  const TOTAL = 22;
+  function toggleCheck(el) { el.classList.toggle('checked'); updateProgress(); }
+  function updateProgress() {
+    const checked = document.querySelectorAll('.check-item.checked').length;
+    document.getElementById('progressFill').style.width = (checked/TOTAL*100)+'%';
+    document.getElementById('progressCount').textContent = checked+' / '+TOTAL;
+  }
+  const obs = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting) e.target.style.opacity='1'; }), {threshold:0.1});
+  document.querySelectorAll('.section').forEach(s => { s.style.opacity='0'; s.style.transition='opacity 0.5s ease'; obs.observe(s); });
+</script>
+</body>
+</html>
